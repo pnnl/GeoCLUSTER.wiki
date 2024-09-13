@@ -7,4 +7,4 @@ The simulation output of every combination of parameters is saved to a compresse
 The economic model takes the output of the below-ground model and combines it with 4 modifiable economic parameters (the ones in the right-hand column) to compute the LCOH and the LCOE. This computation happens at runtime, and isn't pre-computed like the below ground model is.
 
 ## Computational Architecture
-Currently, the webserver and HDF5 files are running on the same EC2. The webserver functions as both the view and the controller, with the hdf5 file as the model.
+Currently, the webserver and HDF5 files are running on the same EC2. The webserver functions as both the view and the controller, with the hdf5 file as the model. GeoCluster can also be ran locally by downloading this repository and following the readme.
