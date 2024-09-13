@@ -1,4 +1,3 @@
-# Current Architecture
 GEOCLUSTER uses a precomputed-simulation to predict the output heat and exergy of a given Closed Loop Geothermal System (CSGS), defined by the heat-exanger type, working fluid, and 7 other modifiable parameters (the ones in the left column of GeoCluster). This output is fed into an economic model which computes the levelized cost of heat (LCOF) and the levelized cost of energy (LCOE) for the given parameters.
 
 ## Below-Ground Model
